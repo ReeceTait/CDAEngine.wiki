@@ -12,3 +12,8 @@
 ### v0.0.3
 - Added in ImGui
 - Created ImGui window
+- Added ImGui events
+- Went bug hunting
+
+### v0.0.4
+- Added input system
